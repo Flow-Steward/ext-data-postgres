@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.17 - 2026-12-01
+
+- Update golang-jwt/jwt/v5 to v5.4.0.
+- Rebuild Linux AMD64 and ARM64 from the reviewed Go module lock.
+
 ## 1.4.16 - 2026-11-26
 
 - Use the upstream Gorilla WebSocket masking fix for GHSA-w67g-5rqw-f597.
