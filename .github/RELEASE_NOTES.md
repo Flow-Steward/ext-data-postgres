@@ -1,5 +1,4 @@
-# 1.4.19
+# 1.4.20
 
-- Update the pinned Toolbox source to v1.19.0 and preserve the approved database profiles.
-- Update OpenTelemetry Go to v1.48.0, Google Gen AI to v1.80.0, GAX to v2.27.1 and Cloud SQL Connector to v1.27.2.
-- Rebuild Linux AMD64 and ARM64 from the reviewed Go module lock.
+- Update OpenTelemetry contrib instrumentation and autoprop to v0.73.0, and the linked propagators to v1.48.0.
+- Update golang.org/x/crypto to v0.60.0 and rebuild Linux AMD64 and ARM64.
