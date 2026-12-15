@@ -7,7 +7,7 @@ import subprocess  # nosec B404
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-COMMIT = "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e"
+COMMIT = "a06773c5df4df550eec0bc52e43f3d336a70c5b5"
 
 
 @pytest.mark.packaged
@@ -19,5 +19,5 @@ def test_native_version_is_reviewed_source_and_supports_offline_startup(target):
         capture_output=True, text=True, timeout=10, check=False,
     )
     assert completed.returncode == 0, completed.stderr
-    expected = "toolbox version 1.19.0+flowsteward.dataset-connectors."
+    expected = "toolbox version 1.20.0+flowsteward.dataset-connectors."
     assert completed.stdout.strip() == expected + target.replace("-", ".") + "." + COMMIT

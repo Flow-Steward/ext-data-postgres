@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.21 - 2026-12-15
+
+- Update the pinned Toolbox source to v1.20.0 and preserve the approved database profiles.
+- Rebuild Linux AMD64 and ARM64 with the verified Go 1.27.5 SDK.
+- Refresh the reviewed module lock for OTLP, gRPC, Google Cloud, and golang.org/x dependencies.
 ## 1.4.20 - 2026-12-05
 
 - Update OpenTelemetry contrib instrumentation and autoprop to v0.73.0, and the linked propagators to v1.48.0.
