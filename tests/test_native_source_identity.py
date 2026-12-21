@@ -19,5 +19,5 @@ def test_native_version_is_reviewed_source_and_supports_offline_startup(target):
         capture_output=True, text=True, timeout=10, check=False,
     )
     assert completed.returncode == 0, completed.stderr
-    expected = "toolbox version 1.20.0+flowsteward.dataset-connectors."
+    expected = "toolbox version 1.21.0+flowsteward.dataset-connectors."
     assert completed.stdout.strip() == expected + target.replace("-", ".") + "." + COMMIT
